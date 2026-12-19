@@ -7,150 +7,97 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="#" class="logo">
-                <svg class="logo-mark" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-                    <use href="#leaf" transform="translate(12 22) scale(0.6)"/>
-                </svg>
-                Elaine Liu
-            </a>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+    <div class="blob blob-sage" aria-hidden="true"></div>
+    <div class="blob blob-peach" aria-hidden="true"></div>
+    <div class="blob blob-mint" aria-hidden="true"></div>
 
-    <section class="hero">
-        <div class="hero-decoration" aria-hidden="true">
-            <div class="blob blob-sage"></div>
-            <div class="blob blob-peach"></div>
-            <div class="blob blob-mint"></div>
-        </div>
-        <div class="hero-content">
-            <p class="hero-eyebrow">— portfolio —</p>
-            <h1 class="hero-title">Building <em>robust and reliable</em>systems</h1>
-            <p class="hero-subtitle"> Aspiring ML/AI engineer. Experience with rigorous evaluation and depolyment of ML models in real-world systems. Specialization in time-series analysis and foundation models.</p>
-            <div class="hero-cta">
-                <a href="#projects" class="btn btn-primary">View my work</a>
-                <a href="#contact" class="btn btn-secondary">Get in touch</a>
-            </div>
-        </div>
-        <div class="wave wave-hero" aria-hidden="true">
-            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,64 C240,120 480,10 720,40 C960,70 1200,120 1440,56 L1440,120 L0,120 Z"/></svg>
-        </div>
-    </section>
+    <div class="page">
+        <header class="topbar">
+            <span class="logo">Elaine Liu Portfolio</span>
+            <nav class="contact-links">
+                <a href="mailto:elaineliu05@gmail.com" class="contact-btn"><span class="icon">✉</span> Email</a>
+                <a href="https://github.com/elaineliu05" class="contact-btn" target="_blank" rel="noopener"><span class="icon">⌨</span> GitHub</a>
+                <a href="https://www.linkedin.com/in/elaine-liu-268960207" class="contact-btn" target="_blank" rel="noopener"><span class="icon">in</span> LinkedIn</a>
+            </nav>
+        </header>
 
-    <section id="about" class="about">
-        <div class="container">
-            <span class="section-kicker">introduction</span>
-            <h2 class="section-title">a little about me</h2>
-            <div class="about-content">
-                <p>
-                    what up! I'm a developer interested in machine learning, data engineering, and AI research. My background is in ML development and evaluation. 
-                    Most recently, I've been working on implementing time-series foundation models for anomaly detection using spacecraft telemetry data at NASA Jet Propulsion Laboratory. 
-                    I've also dabbled in computer vision at MBARI, where I built an automated evaluation pipeline for object detection and tracking models on deep-sea video footage. 
-                    Currently, I'm working on building a solar energy recommendation platform through an AI agent with real-time data ingestion/streaming.
-                </p>
-                <p>
-                    when I'm not at my keyboard you'll probably find me in a new boba shop, training for an ironman (yippee!), or tinkering on a new project.
-                </p>
-                <p>
-                    oh! and tell your cat I say pspsps
-                </p>
-            </div>
-        </div>
-        <div class="wave wave-about" aria-hidden="true">
-            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,56 C260,110 520,20 760,46 C1000,72 1220,116 1440,60 L1440,120 L0,120 Z"/></svg>
-        </div>
-    </section>
+        <main class="layout">
+            <section class="intro">
+                <img src="hiking_pic.jpeg" alt="Elaine Liu hiking above the clouds" class="headshot">
+                <p class="eyebrow">— about me —</p>
 
-    <section id="projects" class="projects">
-        <div class="container">
-            <span class="section-kicker">spotlights</span>
-            <h2 class="section-title">current projects</h2>
-            <div class="projects-grid">
-
-                <article class="project-card">
-                    <svg class="card-leaf" viewBox="0 0 150 270" aria-hidden="true"><use href="#sprig"/></svg>
-                    <div class="project-icon">☀︎</div>
-                    <h3 class="project-title">Solar Data RAG System</h3>
-                    <p class="project-description">
-                        A retrieval-augmented generation system for querying solar energy data. Pairs a
-                        vector store with an LLM to surface grounded insights from sprawling datasets.
+                <div class="about">
+                    <p>
+                        hi! I'm a developer interested in machine learning, data engineering, and AI research. My background is largely in ML development and evaluation for time-series data.
                     </p>
-                    <div class="project-tags">
-                        <span class="tag">Databricks</span>
-                        <span class="tag">RAG</span>
-                        <span class="tag">Vector DB</span>
-                    </div>
-                    <a href="#" class="project-link">View project →</a>
-                </article>
-
-                <article class="project-card">
-                    <svg class="card-leaf" viewBox="0 0 150 270" aria-hidden="true"><use href="#sprig"/></svg>
-                    <div class="project-icon">❋</div>
-                    <h3 class="project-title">Homegrown LLM</h3>
-                    <p class="project-description">
-                        Building and fine-tuning a language model from scratch — exploring architecture
-                        choices, training strategy, and minor optimizations. 
+                    <p>
+                        Most recently, I've worked at NASA's Jet Propulsion Laboratory working on implementing time-series foundation models for anomaly detection using spacecraft telemetry data.
+                        I also have experience in computer vision working at MBARI, where I built an automated evaluation pipeline for object detection and tracking models on deep-sea video footage. 
                     </p>
-                    <div class="project-tags">
-                        <span class="tag">NLP</span>
-                        <span class="tag">PyTorch</span>
-                        <span class="tag">Transformers</span>
-                    </div>
-                    <a href="#" class="project-link">View project →</a>
-                </article>
-
-                <article class="project-card coming-soon">
-                    <svg class="card-leaf" viewBox="0 0 150 270" aria-hidden="true"><use href="#sprig"/></svg>
-                    <div class="project-icon">✿</div>
-                    <h3 class="project-title">More sprouting soon</h3>
-                    <p class="project-description">
-                        A few more experiments are taking root. Check back soon — they're almost
-                        ready to see sunlight.
-                    </p>
-                </article>
-
-            </div>
-        </div>
-        <div class="wave wave-projects" aria-hidden="true">
-            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,60 C240,116 500,16 740,48 C980,80 1200,112 1440,58 L1440,120 L0,120 Z"/></svg>
-        </div>
-    </section>
-
-    <section id="contact" class="contact">
-        <div class="container">
-            <span class="section-kicker">say hi</span>
-            <h2 class="section-title">let's connect!</h2>
-            <div class="contact-content">
-                <p>i'm always happy to chat over coffee or hear about something cool you're building.</p>
-                <div class="contact-links">
-                    <a href="elaineliu05@gmail.com" class="contact-btn">
-                        <span class="icon">✉</span> Email
-                    </a>
-                    <a href="https://github.com/elaineliu05" class="contact-btn" target="_blank" rel="noopener">
-                        <span class="icon">⌨</span> GitHub
-                    </a>
-                    <a href="www.linkedin.com/in/elaine-liu-268960207" class="contact-btn" target="_blank" rel="noopener">
-                        <span class="icon">in</span> LinkedIn
-                    </a>
+                    <p>when I'm not at my keyboard, you'll probably find me in the ceramics studio, training for an ironman, or trying out a new boba shop.</p>
+                   
                 </div>
-            </div>
-        </div>
-        <div class="wave wave-contact" aria-hidden="true">
-            <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,52 C260,106 520,18 760,44 C1000,70 1220,110 1440,58 L1440,120 L0,120 Z"/></svg>
-        </div>
-    </section>
+            </section>
 
-    <footer class="footer">
-        <div class="container">
-            <p>Made with curiosity, caffeine &amp; a little sunlight · © 2026 Elaine Liu</p>
-        </div>
-    </footer>
+            <section class="projects">
+                <span class="section-kicker">highlighted work</span>
+
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3 class="project-title">Solar Panel AI Assistant</h3>
+                    </div>
+                    <p class="project-description">
+                        A retrieval-augmented generation system to help answer questions about solar panel installation. Ingesting real-time solar irradiance data for queries comparing solar potential, ROI analysis, location comparison, and more.
+                    </p>
+                    <div class="project-foot">
+                        <div class="project-tags">
+                            <span class="tag">Databricks</span>
+                            <span class="tag">RAG</span>
+                            <span class="tag">Langchain</span>
+                        </div>
+                        <a href="https://github.com/elaineliu05/solar_project" class="project-link" target="_blank" rel="noopener">View →</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3 class="project-title">MBARI Computer Vision</h3>
+                    </div>
+                    <p class="project-description">
+                        Building an object detection model and tracker evaluation pipeline for deep-sea video footage. Created a gold-standard ground truth dataset evaluated on TrackEval metrics such as HOTA. 
+                    </p>
+                    <div class="project-foot">
+                        <div class="project-tags">
+                            <span class="tag">YOLO</span>
+                            <span class="tag">PyTorch</span>
+                            <span class="tag">Benchmarking</span>
+                        </div>
+                        <a href="https://huggingface.co/datasets/MBARI-org/DeepSea-MOT" class="project-link" target="_blank" rel="noopener">View →</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-head">
+                        <h3 class="project-title">Doney Research Lab</h3>
+                    </div>
+                    <p class="project-description">
+                        Predicting primary productivity using large-scale time-series dataset from the Bermuda Atlantic Time-series Study. Evaluating multiple linear regression, random forest, XGBoost, and LSTM models for robust forecasts. 
+                    </p>
+                    <div class="project-foot">
+                        <div class="project-tags">
+                            <span class="tag">Data cleaning</span>
+                            <span class="tag">Tensorflow</span>
+                            <span class="tag">HPC resources</span>
+                        </div>
+                        <a href="https://github.com/elaineliu05/research-bats" class="project-link" target="_blank" rel="noopener">View →</a>
+                    </div>
+                </article>
+
+            </section>
+        </main>
+
+        <footer class="footer"> © 2026 Elaine Liu</footer>
+    </div>
 
     <script src="script.js"></script>
 </body>
